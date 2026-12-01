@@ -38,7 +38,7 @@ jobs:
         with:
           persist-credentials: false
       - name: Install pinned repository tools
-        uses: jdx/mise-action@7a4e45a543138629540c9a1616d08632b893e492 # v5.0.1
+        uses: jdx/mise-action@3277a0f272901982804abc53abd93520db809be4 # v5.4.0
       - name: Run quality gates
         run: mise run ci
   minimum-macos:
@@ -56,7 +56,7 @@ jobs:
         with:
           persist-credentials: false
       - name: Install pinned repository tools
-        uses: jdx/mise-action@7a4e45a543138629540c9a1616d08632b893e492 # v5.0.1
+        uses: jdx/mise-action@3277a0f272901982804abc53abd93520db809be4 # v5.4.0
       # The package needs Swift 6; pin the newest Xcode 16 the image has.
       - name: Select the newest Xcode 16
         run: |
